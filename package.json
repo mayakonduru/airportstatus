@@ -1,0 +1,27 @@
+{
+  "name": "airportstatus-files",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "start": "node index.js",
+  "test": "echo \"No automated tests configured yet\""
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/INST377-UMD/inst377-final-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/INST377-UMD/inst377-final-project/issues"
+  },
+  "homepage": "https://github.com/INST377-UMD/inst377-final-project#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}

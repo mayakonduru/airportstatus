@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AirportStatus | Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Airport Status</h1>
+            <div>
+                <a href="index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="about.html">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="dashboard">
+
+            <h2>Airport Dashboard</h2>
+
+            <p id="airport-name">Loading Airport Information...</p>
+
+            <div class="flight-summary">
+                <h3>Flight Status Overview</h3>
+
+                <p>🟢 On Time: <span id="on-time">0</span></p>
+                <p>🟡 Delayed: <span id="delayed">0</span></p>
+                <p>🔴 Cancelled: <span id="cancelled">0</span></p>
+            </div>
+            <div class="flight-chart">
+                <h3>Flight Status Chart</h3>
+                <canvas id="flight-status-chart"></canvas>
+            </div>
+
+            <div class="airport-map-section">
+                <h3>Airport Location</h3>
+            <div id="airport-map"></div>
+            </div>
+
+            <div class="flight-controls">
+                <label for="flight-direction">Flight Type:</label>
+
+                <select id="flight-direction">
+                    <option value="departure">Departures</option>
+                    <option value="arrival">Arrivals</option>
+                </select>
+            </div>
+
+            <div class="flight-lookup">
+                <h3>Find a Flight</h3>
+
+                <form id="flight-lookup-form">
+                <input
+                    type="text"
+                    id="flight-number"
+                    placeholder="Enter flight number (e.g. WN4538)"
+                    required
+                >       
+
+                <button type="submit">Search Flight</button>
+            </form>
+
+            <div id="flight-lookup-result"></div>
+        </div>
+
+            <p id="dashboard-message">
+                Flight information will display here.
+            </p>
+
+            <div id="flight-list"></div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>AirportStatus &copy; 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>
+
+</body>
+</html>
